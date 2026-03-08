@@ -1,0 +1,4807 @@
+{
+  "location_scores": [
+    {
+      "id": "1769582527868",
+      "lat": 3.1378,
+      "lng": 101.6798,
+      "score": 84,
+      "breakdown": {
+        "foot_traffic_score": 83,
+        "demographic_score": 81,
+        "competition_score": 96,
+        "accessibility_score": 89
+      },
+      "demographics": {
+        "population": 51828,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:42:07.868Z"
+    },
+    {
+      "id": "1769582535231",
+      "lat": 3.1521,
+      "lng": 101.7101,
+      "score": 80,
+      "breakdown": {
+        "foot_traffic_score": 77,
+        "demographic_score": 77,
+        "competition_score": 100,
+        "accessibility_score": 85
+      },
+      "demographics": {
+        "population": 55125,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:42:15.231Z"
+    },
+    {
+      "id": "1769582545836",
+      "lat": 3.1472,
+      "lng": 101.6974,
+      "score": 84,
+      "breakdown": {
+        "foot_traffic_score": 80,
+        "demographic_score": 81,
+        "competition_score": 96,
+        "accessibility_score": 89
+      },
+      "demographics": {
+        "population": 45567,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:42:25.836Z"
+    },
+    {
+      "id": "1769582555214",
+      "lat": 3.147,
+      "lng": 101.6964,
+      "score": 87,
+      "breakdown": {
+        "foot_traffic_score": 83,
+        "demographic_score": 84,
+        "competition_score": 93,
+        "accessibility_score": 92
+      },
+      "demographics": {
+        "population": 52867,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:42:35.214Z"
+    },
+    {
+      "id": "1769582557540",
+      "lat": 3.1459,
+      "lng": 101.7115,
+      "score": 95,
+      "breakdown": {
+        "foot_traffic_score": 98,
+        "demographic_score": 92,
+        "competition_score": 85,
+        "accessibility_score": 100
+      },
+      "demographics": {
+        "population": 53911,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:42:37.540Z"
+    },
+    {
+      "id": "1769582558899",
+      "lat": 3.1405,
+      "lng": 101.7136,
+      "score": 83,
+      "breakdown": {
+        "foot_traffic_score": 87,
+        "demographic_score": 80,
+        "competition_score": 97,
+        "accessibility_score": 88
+      },
+      "demographics": {
+        "population": 46346,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:42:38.899Z"
+    },
+    {
+      "id": "1769582582413",
+      "lat": 3.154,
+      "lng": 101.7102,
+      "score": 94,
+      "breakdown": {
+        "foot_traffic_score": 93,
+        "demographic_score": 91,
+        "competition_score": 86,
+        "accessibility_score": 99
+      },
+      "demographics": {
+        "population": 64623,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:43:02.413Z"
+    },
+    {
+      "id": "1769582583224",
+      "lat": 3.1428,
+      "lng": 101.6919,
+      "score": 92,
+      "breakdown": {
+        "foot_traffic_score": 92,
+        "demographic_score": 89,
+        "competition_score": 88,
+        "accessibility_score": 97
+      },
+      "demographics": {
+        "population": 64378,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:43:03.224Z"
+    },
+    {
+      "id": "loc_1769583279771",
+      "lat": 3.1486,
+      "lng": 101.6975,
+      "score": 93,
+      "breakdown": {
+        "foot_traffic_score": 91,
+        "demographic_score": 93,
+        "competition_score": 92,
+        "accessibility_score": 95
+      },
+      "demographics": {
+        "population": 48001,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:54:39.771Z"
+    },
+    {
+      "id": "loc_1769583286906",
+      "lat": 3.146,
+      "lng": 101.7138,
+      "score": 77,
+      "breakdown": {
+        "foot_traffic_score": 80,
+        "demographic_score": 80,
+        "competition_score": 93,
+        "accessibility_score": 74
+      },
+      "demographics": {
+        "population": 58419,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:54:46.906Z"
+    },
+    {
+      "id": "loc_1769583295049",
+      "lat": 3.1368,
+      "lng": 101.7058,
+      "score": 81,
+      "breakdown": {
+        "foot_traffic_score": 79,
+        "demographic_score": 79,
+        "competition_score": 89,
+        "accessibility_score": 78
+      },
+      "demographics": {
+        "population": 60699,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:54:55.050Z"
+    },
+    {
+      "id": "loc_1769583310817",
+      "lat": 3.1427,
+      "lng": 101.6842,
+      "score": 78,
+      "breakdown": {
+        "foot_traffic_score": 77,
+        "demographic_score": 76,
+        "competition_score": 92,
+        "accessibility_score": 76
+      },
+      "demographics": {
+        "population": 49588,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T06:55:10.817Z"
+    },
+    {
+      "id": "loc_1769583913513",
+      "lat": 3.1467,
+      "lng": 101.698,
+      "score": 82,
+      "breakdown": {
+        "foot_traffic_score": 85,
+        "demographic_score": 80,
+        "competition_score": 88,
+        "accessibility_score": 82
+      },
+      "demographics": {
+        "population": 49153,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:05:13.513Z"
+    },
+    {
+      "id": "loc_1769583916068",
+      "lat": 3.1424,
+      "lng": 101.7064,
+      "score": 79,
+      "breakdown": {
+        "foot_traffic_score": 81,
+        "demographic_score": 77,
+        "competition_score": 91,
+        "accessibility_score": 74
+      },
+      "demographics": {
+        "population": 57940,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:05:16.068Z"
+    },
+    {
+      "id": "loc_1769583998607",
+      "lat": 3.1424,
+      "lng": 101.7048,
+      "score": 87,
+      "breakdown": {
+        "foot_traffic_score": 89,
+        "demographic_score": 83,
+        "competition_score": 83,
+        "accessibility_score": 87
+      },
+      "demographics": {
+        "population": 45862,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:06:38.607Z"
+    },
+    {
+      "id": "loc_1769584758224",
+      "lat": 3.1488,
+      "lng": 101.7113,
+      "score": 85,
+      "breakdown": {
+        "foot_traffic_score": 82,
+        "demographic_score": 88,
+        "competition_score": 85,
+        "accessibility_score": 80
+      },
+      "demographics": {
+        "population": 49398,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:19:18.224Z"
+    },
+    {
+      "id": "loc_1769584772142",
+      "lat": 3.1291,
+      "lng": 101.6963,
+      "score": 89,
+      "breakdown": {
+        "foot_traffic_score": 95,
+        "demographic_score": 90,
+        "competition_score": 81,
+        "accessibility_score": 94
+      },
+      "demographics": {
+        "population": 61619,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:19:32.142Z"
+    },
+    {
+      "id": "loc_1769584773326",
+      "lat": 3.1277,
+      "lng": 101.6862,
+      "score": 87,
+      "breakdown": {
+        "foot_traffic_score": 91,
+        "demographic_score": 87,
+        "competition_score": 83,
+        "accessibility_score": 85
+      },
+      "demographics": {
+        "population": 61899,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:19:33.326Z"
+    },
+    {
+      "id": "loc_1769584780223",
+      "lat": 3.1301,
+      "lng": 101.7138,
+      "score": 84,
+      "breakdown": {
+        "foot_traffic_score": 83,
+        "demographic_score": 87,
+        "competition_score": 86,
+        "accessibility_score": 86
+      },
+      "demographics": {
+        "population": 45915,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:19:40.223Z"
+    },
+    {
+      "id": "loc_1769584809526",
+      "lat": 3.1272,
+      "lng": 101.6942,
+      "score": 86,
+      "breakdown": {
+        "foot_traffic_score": 91,
+        "demographic_score": 87,
+        "competition_score": 84,
+        "accessibility_score": 89
+      },
+      "demographics": {
+        "population": 46924,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:20:09.526Z"
+    },
+    {
+      "id": "loc_1769584814714",
+      "lat": 3.2556,
+      "lng": 101.6318,
+      "score": 94,
+      "breakdown": {
+        "foot_traffic_score": 93,
+        "demographic_score": 95,
+        "competition_score": 91,
+        "accessibility_score": 90
+      },
+      "demographics": {
+        "population": 53463,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:20:14.714Z"
+    },
+    {
+      "id": "loc_1769584821539",
+      "lat": 3.1338,
+      "lng": 101.6878,
+      "score": 99,
+      "breakdown": {
+        "foot_traffic_score": 99,
+        "demographic_score": 95,
+        "competition_score": 86,
+        "accessibility_score": 100
+      },
+      "demographics": {
+        "population": 56274,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:20:21.539Z"
+    },
+    {
+      "id": "loc_1769584835539",
+      "lat": 3.1316,
+      "lng": 101.6684,
+      "score": 86,
+      "breakdown": {
+        "foot_traffic_score": 84,
+        "demographic_score": 86,
+        "competition_score": 84,
+        "accessibility_score": 85
+      },
+      "demographics": {
+        "population": 56909,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:20:35.539Z"
+    },
+    {
+      "id": "loc_1769585389737",
+      "lat": 3.1419,
+      "lng": 101.687,
+      "score": 84,
+      "breakdown": {
+        "foot_traffic_score": 90,
+        "demographic_score": 82,
+        "competition_score": 86,
+        "accessibility_score": 85
+      },
+      "demographics": {
+        "population": 50451,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:29:49.737Z"
+    },
+    {
+      "id": "loc_1769585391147",
+      "lat": 3.1417,
+      "lng": 101.6858,
+      "score": 93,
+      "breakdown": {
+        "foot_traffic_score": 93,
+        "demographic_score": 96,
+        "competition_score": 92,
+        "accessibility_score": 92
+      },
+      "demographics": {
+        "population": 49187,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:29:51.147Z"
+    },
+    {
+      "id": "loc_1769585394574",
+      "lat": 3.1338,
+      "lng": 101.7031,
+      "score": 78,
+      "breakdown": {
+        "foot_traffic_score": 75,
+        "demographic_score": 78,
+        "competition_score": 92,
+        "accessibility_score": 72
+      },
+      "demographics": {
+        "population": 63603,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:29:54.574Z"
+    },
+    {
+      "id": "loc_1769585410171",
+      "lat": 3.1338,
+      "lng": 101.7037,
+      "score": 85,
+      "breakdown": {
+        "foot_traffic_score": 88,
+        "demographic_score": 85,
+        "competition_score": 85,
+        "accessibility_score": 83
+      },
+      "demographics": {
+        "population": 61149,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:30:10.171Z"
+    },
+    {
+      "id": "loc_1769585413357",
+      "lat": 3.1326,
+      "lng": 101.7087,
+      "score": 77,
+      "breakdown": {
+        "foot_traffic_score": 76,
+        "demographic_score": 80,
+        "competition_score": 93,
+        "accessibility_score": 81
+      },
+      "demographics": {
+        "population": 57815,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:30:13.357Z"
+    },
+    {
+      "id": "loc_1769585416145",
+      "lat": 3.1422,
+      "lng": 101.6916,
+      "score": 77,
+      "breakdown": {
+        "foot_traffic_score": 75,
+        "demographic_score": 74,
+        "competition_score": 93,
+        "accessibility_score": 77
+      },
+      "demographics": {
+        "population": 56178,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:30:16.145Z"
+    },
+    {
+      "id": "loc_1769585418101",
+      "lat": 3.149,
+      "lng": 101.6982,
+      "score": 92,
+      "breakdown": {
+        "foot_traffic_score": 91,
+        "demographic_score": 88,
+        "competition_score": 93,
+        "accessibility_score": 91
+      },
+      "demographics": {
+        "population": 49358,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T07:30:18.101Z"
+    },
+    {
+      "id": "loc_1769589837205",
+      "lat": 3.7883,
+      "lng": 103.2715,
+      "score": 89,
+      "breakdown": {
+        "foot_traffic_score": 94,
+        "demographic_score": 86,
+        "competition_score": 81,
+        "accessibility_score": 88
+      },
+      "demographics": {
+        "population": 55781,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T08:43:57.205Z"
+    },
+    {
+      "id": "loc_1769589849829",
+      "lat": 3.8483,
+      "lng": 103.2538,
+      "score": 93,
+      "breakdown": {
+        "foot_traffic_score": 91,
+        "demographic_score": 95,
+        "competition_score": 92,
+        "accessibility_score": 91
+      },
+      "demographics": {
+        "population": 53061,
+        "avg_income": "RM 6,500"
+      },
+      "created_at": "2026-01-28T08:44:09.829Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1769584832131",
+      "name": "KL Sentral",
+      "location": {
+        "cached": false,
+        "id": "loc_1769584821539",
+        "lat": 3.1338,
+        "lng": 101.6878,
+        "score": 99,
+        "breakdown": {
+          "foot_traffic_score": 99,
+          "demographic_score": 95,
+          "competition_score": 86,
+          "accessibility_score": 100
+        },
+        "demographics": {
+          "population": 56274,
+          "avg_income": "RM 6,500"
+        },
+        "created_at": "2026-01-28T07:20:21.539Z",
+        "address": "Kuala Lumpur, Malaysia",
+        "place_name": "Kuala Lumpur, Malaysia"
+      },
+      "score": 99,
+      "created_at": "2026-01-28T07:20:32.020Z",
+      "address": "Kuala Lumpur, Malaysia"
+    },
+    {
+      "id": "1769584839967",
+      "name": "Bangsar",
+      "location": {
+        "cached": false,
+        "id": "loc_1769584835539",
+        "lat": 3.1316,
+        "lng": 101.6684,
+        "score": 86,
+        "breakdown": {
+          "foot_traffic_score": 84,
+          "demographic_score": 86,
+          "competition_score": 84,
+          "accessibility_score": 85
+        },
+        "demographics": {
+          "population": 56909,
+          "avg_income": "RM 6,500"
+        },
+        "created_at": "2026-01-28T07:20:35.539Z",
+        "address": "Kuala Lumpur, Malaysia",
+        "place_name": "Kuala Lumpur, Malaysia"
+      },
+      "score": 86,
+      "created_at": "2026-01-28T07:20:39.952Z",
+      "address": "Kuala Lumpur, Malaysia"
+    },
+    {
+      "id": "1769589847917",
+      "name": "Kuantang",
+      "location": {
+        "id": "point_1769589837288",
+        "lng": 103.27151377394443,
+        "lat": 3.788324952678664,
+        "score": 89,
+        "color": "#1a0b2e",
+        "address": "Kuantan, Pahang, Malaysia"
+      },
+      "score": 89,
+      "created_at": "2026-01-28T08:44:07.893Z"
+    },
+    {
+      "id": "proj_1769615886395",
+      "status": "active",
+      "tags": [],
+      "name": "50000",
+      "industry_type": "retail",
+      "location": {
+        "id": "loc_1769615883441_8ft47gebw",
+        "lat": 3.1443135049360222,
+        "lng": 101.69874463500571,
+        "industry": "retail",
+        "weights": {
+          "foot_traffic": 0.35,
+          "rent_affordability": 0.2,
+          "competition": 0.2,
+          "parking": 0.15,
+          "demographics": 0.1
+        },
+        "base_score": 64,
+        "weighted_score": 59,
+        "breakdown": {
+          "foot_traffic_score": 62,
+          "demographic_score": 73,
+          "competition_score": 49,
+          "accessibility_score": 74
+        },
+        "demographics": {
+          "population": 32686,
+          "avg_income": "RM 4,500 - 7,500"
+        },
+        "market_analysis": {
+          "total_addressable_market": 32686,
+          "existing_supply": 2,
+          "avg_utilization": 0.85,
+          "unmet_demand": 1902.8999999999996,
+          "saturation_level": "balanced",
+          "recommendation": "VIABLE - Limited unmet demand. Premium positioning required."
+        },
+        "monte_carlo": {
+          "p10": 66126.65463342679,
+          "p50": 121231.09352573821,
+          "p90": 192038.04091464324,
+          "mean": 126064,
+          "std_dev": 50033,
+          "bankruptcy_probability": 0
+        },
+        "scenarios": [
+          {
+            "name": "Conservative",
+            "monthly_revenue": 72835,
+            "break_even_month": 4,
+            "year1_profit": 440489,
+            "verdict": "✓ Excellent"
+          },
+          {
+            "name": "Baseline",
+            "monthly_revenue": 126945,
+            "break_even_month": 2,
+            "year1_profit": 1099224,
+            "verdict": "✓ Excellent"
+          },
+          {
+            "name": "Optimistic",
+            "monthly_revenue": 200732,
+            "break_even_month": 1,
+            "year1_profit": 1989371,
+            "verdict": "✓ Excellent"
+          }
+        ],
+        "temporal": {
+          "hourly_heat": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            10,
+            20,
+            35,
+            55,
+            75,
+            85,
+            90,
+            95,
+            90,
+            85,
+            80,
+            85,
+            90,
+            95,
+            85,
+            60,
+            30,
+            10,
+            5
+          ],
+          "weekday_vs_weekend": {
+            "mon": 85,
+            "tue": 90,
+            "wed": 95,
+            "thu": 90,
+            "fri": 100,
+            "sat": 110,
+            "sun": 95
+          },
+          "seasonal_index": {
+            "ramadan": 0.7,
+            "raya": 0.4,
+            "school_holiday": 1.2,
+            "monsoon": 0.9,
+            "normal": 1
+          },
+          "recommended_hours": "10am-10pm (Weekend heavy)"
+        },
+        "sensitivity": [
+          {
+            "factor": "foot_traffic",
+            "increase": 60,
+            "decrease": 59
+          },
+          {
+            "factor": "rent_affordability",
+            "increase": 58,
+            "decrease": 61
+          },
+          {
+            "factor": "competition",
+            "increase": 58,
+            "decrease": 61
+          },
+          {
+            "factor": "parking",
+            "increase": 61,
+            "decrease": 58
+          },
+          {
+            "factor": "demographics",
+            "increase": 61,
+            "decrease": 58
+          }
+        ],
+        "created_at": "2026-01-28T15:58:03.441Z",
+        "expires_at": "2026-02-27T15:58:03.441Z",
+        "location": {
+          "lat": 3.1443135049360222,
+          "lng": 101.69874463500571
+        },
+        "address": "50000, Kuala Lumpur, Malaysia",
+        "estimated_rent": 7843
+      },
+      "score": 59,
+      "address": "50000, Kuala Lumpur, Malaysia",
+      "created_at": "2026-01-28T15:58:06.396Z",
+      "updated_at": "2026-01-28T15:58:06.396Z"
+    },
+    {
+      "id": "proj_1769615889155",
+      "status": "active",
+      "tags": [],
+      "name": "50200",
+      "industry_type": "retail",
+      "location": {
+        "id": "loc_1769615887862_ton7t0vvk",
+        "lat": 3.14731305222395,
+        "lng": 101.70423779906872,
+        "industry": "retail",
+        "weights": {
+          "foot_traffic": 0.35,
+          "rent_affordability": 0.2,
+          "competition": 0.2,
+          "parking": 0.15,
+          "demographics": 0.1
+        },
+        "base_score": 87,
+        "weighted_score": 85,
+        "breakdown": {
+          "foot_traffic_score": 96,
+          "demographic_score": 94,
+          "competition_score": 96,
+          "accessibility_score": 65
+        },
+        "demographics": {
+          "population": 26788,
+          "avg_income": "RM 4,500 - 7,500"
+        },
+        "market_analysis": {
+          "total_addressable_market": 26788,
+          "existing_supply": 4,
+          "avg_utilization": 0.85,
+          "unmet_demand": 0,
+          "saturation_level": "saturated",
+          "recommendation": "CAUTION - Market near capacity. Only enter with strong differentiation."
+        },
+        "monte_carlo": {
+          "p10": 105047.7315465411,
+          "p50": 187277.42925675778,
+          "p90": 297887.2615686517,
+          "mean": 196205,
+          "std_dev": 77645,
+          "bankruptcy_probability": 0
+        },
+        "scenarios": [
+          {
+            "name": "Conservative",
+            "monthly_revenue": 112776,
+            "break_even_month": 2,
+            "year1_profit": 958715,
+            "verdict": "✓ Excellent"
+          },
+          {
+            "name": "Baseline",
+            "monthly_revenue": 196560,
+            "break_even_month": 1,
+            "year1_profit": 1969992,
+            "verdict": "✓ Excellent"
+          },
+          {
+            "name": "Optimistic",
+            "monthly_revenue": 310811,
+            "break_even_month": 1,
+            "year1_profit": 3343934,
+            "verdict": "✓ Excellent"
+          }
+        ],
+        "temporal": {
+          "hourly_heat": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            10,
+            20,
+            35,
+            55,
+            75,
+            85,
+            90,
+            95,
+            90,
+            85,
+            80,
+            85,
+            90,
+            95,
+            85,
+            60,
+            30,
+            10,
+            5
+          ],
+          "weekday_vs_weekend": {
+            "mon": 85,
+            "tue": 90,
+            "wed": 95,
+            "thu": 90,
+            "fri": 100,
+            "sat": 110,
+            "sun": 95
+          },
+          "seasonal_index": {
+            "ramadan": 0.7,
+            "raya": 0.4,
+            "school_holiday": 1.2,
+            "monsoon": 0.9,
+            "normal": 1
+          },
+          "recommended_hours": "10am-10pm (Weekend heavy)"
+        },
+        "sensitivity": [
+          {
+            "factor": "foot_traffic",
+            "increase": 87,
+            "decrease": 84
+          },
+          {
+            "factor": "rent_affordability",
+            "increase": 83,
+            "decrease": 88
+          },
+          {
+            "factor": "competition",
+            "increase": 87,
+            "decrease": 84
+          },
+          {
+            "factor": "parking",
+            "increase": 83,
+            "decrease": 88
+          },
+          {
+            "factor": "demographics",
+            "increase": 86,
+            "decrease": 84
+          }
+        ],
+        "created_at": "2026-01-28T15:58:07.862Z",
+        "expires_at": "2026-02-27T15:58:07.862Z",
+        "location": {
+          "lat": 3.14731305222395,
+          "lng": 101.70423779906872
+        },
+        "address": "50200, Kuala Lumpur, Malaysia",
+        "estimated_rent": 4894
+      },
+      "score": 85,
+      "address": "50200, Kuala Lumpur, Malaysia",
+      "created_at": "2026-01-28T15:58:09.155Z",
+      "updated_at": "2026-01-28T15:58:09.155Z"
+    },
+    {
+      "id": "proj_1769616593762",
+      "status": "active",
+      "tags": [],
+      "name": "50150",
+      "industry_type": "fnb",
+      "location": {
+        "id": "loc_1769616579076_i02lucvxm",
+        "lat": 3.1424280707971377,
+        "lng": 101.70672688903358,
+        "score": 64,
+        "industry": "restaurant",
+        "breakdown": {
+          "foot_traffic_score": 72,
+          "demographic_score": 59,
+          "competition_score": 66,
+          "accessibility_score": 59
+        },
+        "demographics": {
+          "population": 40398,
+          "avg_income": "RM 6,000 - 10,000",
+          "age_distribution": {
+            "18-25": 22,
+            "26-35": 36,
+            "36-50": 34,
+            "50+": 15
+          }
+        },
+        "revenue_projection": {
+          "daily_foot_traffic": 1920,
+          "conversion_rate": "4.0%",
+          "daily_customers": 76,
+          "avg_ticket": 45,
+          "monthly_revenue": 103680,
+          "estimated_monthly_rent": 22394,
+          "rent_to_revenue_ratio": "21.6%"
+        },
+        "risks": [
+          {
+            "type": "beginner_risk",
+            "severity": "high",
+            "message": "High risk location - experienced operators only",
+            "icon": "🛑"
+          }
+        ],
+        "created_at": "2026-01-28T16:09:39.076Z",
+        "rookie_guidance": {
+          "verdict": "risky",
+          "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+          "specific_advice": [
+            "Rent is RM 10,394 over your safe budget. If sales are slow, you might struggle to pay rent."
+          ],
+          "budget_status": "over_budget",
+          "experience_match": "suitable",
+          "checklist": [
+            {
+              "text": "⚠️ Negotiate rent down or look elsewhere",
+              "checked": false,
+              "critical": true
+            },
+            {
+              "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+              "checked": false,
+              "critical": true
+            },
+            {
+              "text": "Count how many similar shops are within 200m",
+              "checked": false,
+              "critical": true
+            },
+            {
+              "text": "Ask neighboring shops: \"Business good?\"",
+              "checked": false,
+              "critical": false
+            },
+            {
+              "text": "Check parking availability during peak hours",
+              "checked": false,
+              "critical": true
+            }
+          ]
+        },
+        "expires_at": "2026-02-27T16:09:39.076Z"
+      },
+      "score": 64,
+      "address": "50150, Kuala Lumpur, Malaysia",
+      "created_at": "2026-01-28T16:09:53.762Z",
+      "updated_at": "2026-01-28T16:09:53.762Z"
+    },
+    {
+      "id": "proj_1769616606364",
+      "status": "active",
+      "tags": [],
+      "name": "59000",
+      "industry_type": "fnb",
+      "location": {
+        "id": "loc_1769616601003_m79rafuag",
+        "lat": 3.128201503526583,
+        "lng": 101.67763028564121,
+        "score": 82,
+        "industry": "restaurant",
+        "breakdown": {
+          "foot_traffic_score": 83,
+          "demographic_score": 89,
+          "competition_score": 94,
+          "accessibility_score": 61
+        },
+        "demographics": {
+          "population": 47029,
+          "avg_income": "RM 6,000 - 10,000",
+          "age_distribution": {
+            "18-25": 28,
+            "26-35": 41,
+            "36-50": 37,
+            "50+": 15
+          }
+        },
+        "revenue_projection": {
+          "daily_foot_traffic": 2460,
+          "conversion_rate": "4.0%",
+          "daily_customers": 98,
+          "avg_ticket": 45,
+          "monthly_revenue": 132840,
+          "estimated_monthly_rent": 28693,
+          "rent_to_revenue_ratio": "21.6%"
+        },
+        "risks": [],
+        "created_at": "2026-01-28T16:10:01.003Z",
+        "rookie_guidance": {
+          "verdict": "risky",
+          "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+          "specific_advice": [
+            "Rent is RM 16,693 over your safe budget. If sales are slow, you might struggle to pay rent."
+          ],
+          "budget_status": "over_budget",
+          "experience_match": "suitable",
+          "checklist": [
+            {
+              "text": "⚠️ Negotiate rent down or look elsewhere",
+              "checked": false,
+              "critical": true
+            },
+            {
+              "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+              "checked": false,
+              "critical": true
+            },
+            {
+              "text": "Count how many similar shops are within 200m",
+              "checked": false,
+              "critical": true
+            },
+            {
+              "text": "Ask neighboring shops: \"Business good?\"",
+              "checked": false,
+              "critical": false
+            },
+            {
+              "text": "Check parking availability during peak hours",
+              "checked": false,
+              "critical": true
+            }
+          ]
+        },
+        "expires_at": "2026-02-27T16:10:01.003Z"
+      },
+      "score": 82,
+      "address": "59000, Kuala Lumpur, Malaysia",
+      "created_at": "2026-01-28T16:10:06.364Z",
+      "updated_at": "2026-01-28T16:10:06.364Z"
+    }
+  ],
+  "locations": [
+    {
+      "lat": 3.1437912280376707,
+      "lng": 101.6918658308474,
+      "score": 84,
+      "breakdown": {
+        "foot_traffic_score": 86,
+        "demographic_score": 64,
+        "competition_score": 93,
+        "accessibility_score": 99
+      },
+      "demographics": {
+        "population": 26999,
+        "avg_income": "RM 3,000 - 5,500",
+        "age_distribution": {
+          "18-25": 26,
+          "26-35": 43,
+          "36-50": 29,
+          "50+": 2
+        }
+      },
+      "transit": {
+        "nearest_station": "Sentral LRT/MRT",
+        "distance_meters": 866,
+        "ridership_daily": 18331
+      },
+      "risks": [],
+      "recommended_for": [
+        "casual_dining",
+        "services"
+      ],
+      "avoid_for": [],
+      "id": "loc_1769590486448_h1boz6jjr",
+      "created_at": "2026-01-28T08:54:46.448Z",
+      "expires_at": "2026-02-27T08:54:46.448Z"
+    },
+    {
+      "lat": 3.1425051960039667,
+      "lng": 101.7086952999781,
+      "score": 70,
+      "breakdown": {
+        "foot_traffic_score": 84,
+        "demographic_score": 61,
+        "competition_score": 67,
+        "accessibility_score": 61
+      },
+      "demographics": {
+        "population": 47152,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 24,
+          "26-35": 42,
+          "36-50": 35,
+          "50+": -1
+        }
+      },
+      "transit": {
+        "nearest_station": "Pavilion LRT/MRT",
+        "distance_meters": 384,
+        "ridership_daily": 51921
+      },
+      "risks": [],
+      "recommended_for": [
+        "warehouse",
+        "logistics"
+      ],
+      "avoid_for": [],
+      "id": "loc_1769590493659_gai7vvcia",
+      "created_at": "2026-01-28T08:54:53.659Z",
+      "expires_at": "2026-02-27T08:54:53.659Z"
+    },
+    {
+      "lat": 3.1295590520263374,
+      "lng": 101.71238747943016,
+      "score": 84,
+      "breakdown": {
+        "foot_traffic_score": 93,
+        "demographic_score": 75,
+        "competition_score": 74,
+        "accessibility_score": 92
+      },
+      "demographics": {
+        "population": 39981,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 33,
+          "26-35": 46,
+          "36-50": 38,
+          "50+": -17
+        }
+      },
+      "transit": {
+        "nearest_station": "Pavilion LRT/MRT",
+        "distance_meters": 393,
+        "ridership_daily": 39968
+      },
+      "risks": [],
+      "recommended_for": [
+        "casual_dining",
+        "services"
+      ],
+      "avoid_for": [],
+      "id": "loc_1769590495493_6kthskqmv",
+      "created_at": "2026-01-28T08:54:55.493Z",
+      "expires_at": "2026-02-27T08:54:55.493Z"
+    },
+    {
+      "lat": 3.1557083827186574,
+      "lng": 101.6687682431151,
+      "score": 87,
+      "breakdown": {
+        "foot_traffic_score": 80,
+        "demographic_score": 85,
+        "competition_score": 92,
+        "accessibility_score": 98
+      },
+      "demographics": {
+        "population": 50620,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 25,
+          "26-35": 40,
+          "36-50": 37,
+          "50+": -2
+        }
+      },
+      "transit": {
+        "nearest_station": "Bangsar LRT/MRT",
+        "distance_meters": 740,
+        "ridership_daily": 57700
+      },
+      "risks": [],
+      "recommended_for": [
+        "premium_fnb",
+        "boutique_retail"
+      ],
+      "avoid_for": [],
+      "id": "loc_1769590502504_o0ga5r2bq",
+      "created_at": "2026-01-28T08:55:02.504Z",
+      "expires_at": "2026-02-27T08:55:02.504Z"
+    },
+    {
+      "lat": 3.1267763654364273,
+      "lng": 101.69278995125353,
+      "score": 75,
+      "breakdown": {
+        "foot_traffic_score": 75,
+        "demographic_score": 62,
+        "competition_score": 80,
+        "accessibility_score": 90
+      },
+      "demographics": {
+        "population": 44725,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 25,
+          "26-35": 37,
+          "36-50": 32,
+          "50+": 6
+        }
+      },
+      "transit": {
+        "nearest_station": "Sentral LRT/MRT",
+        "distance_meters": 375,
+        "ridership_daily": 47875
+      },
+      "risks": [],
+      "recommended_for": [
+        "casual_dining",
+        "services"
+      ],
+      "avoid_for": [],
+      "id": "loc_1769590966771_sg1ehjq17",
+      "created_at": "2026-01-28T09:02:46.771Z",
+      "expires_at": "2026-02-27T09:02:46.772Z"
+    },
+    {
+      "id": "loc_1769613804686_rkdkxww97",
+      "lat": 3.150483992824121,
+      "lng": 101.68973241271527,
+      "industry": "retail",
+      "weights": {
+        "foot_traffic": 0.15356747571855844,
+        "rent_affordability": 0.08775284326774771,
+        "competition": 0.08775284326774771,
+        "parking": 0.06581463245081076,
+        "demographics": 0.6051122052951355
+      },
+      "base_score": 66,
+      "weighted_score": 66,
+      "breakdown": {
+        "foot_traffic_score": 89,
+        "demographic_score": 69,
+        "competition_score": 47,
+        "accessibility_score": 61
+      },
+      "demographics": {
+        "population": 38529,
+        "avg_income": "RM 4,500 - 7,500"
+      },
+      "market_analysis": {
+        "total_addressable_market": 38529,
+        "existing_supply": 2,
+        "avg_utilization": 0.85,
+        "unmet_demand": 2779.3499999999995,
+        "saturation_level": "balanced",
+        "recommendation": "VIABLE - Limited unmet demand. Premium positioning required."
+      },
+      "monte_carlo": {
+        "p10": 96814.49505677441,
+        "p50": 173059.7011815644,
+        "p90": 276121.9445071403,
+        "mean": 181256,
+        "std_dev": 71770,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 104553,
+          "break_even_month": 2,
+          "year1_profit": 782552,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 182228,
+          "break_even_month": 1,
+          "year1_profit": 1727562,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 288147,
+          "break_even_month": 1,
+          "year1_profit": 3005057,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 69,
+          "decrease": 63
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 62,
+          "decrease": 70
+        },
+        {
+          "factor": "competition",
+          "increase": 64,
+          "decrease": 68
+        },
+        {
+          "factor": "parking",
+          "increase": 65,
+          "decrease": 66
+        },
+        {
+          "factor": "demographics",
+          "increase": 67,
+          "decrease": 65
+        }
+      ],
+      "created_at": "2026-01-28T15:23:24.686Z",
+      "expires_at": "2026-02-27T15:23:24.686Z"
+    },
+    {
+      "id": "loc_1769613945612_5vkt2vhaq",
+      "lat": 3.2020684188234867,
+      "lng": 101.71827725167697,
+      "industry": "services",
+      "weights": {
+        "foot_traffic": 0.10597985186005297,
+        "rent_affordability": 0.1589697777900795,
+        "competition": 0.5495856295947749,
+        "parking": 0.1324748148250662,
+        "demographics": 0.05298992593002649
+      },
+      "base_score": 69,
+      "weighted_score": 51,
+      "breakdown": {
+        "foot_traffic_score": 96,
+        "demographic_score": 80,
+        "competition_score": 53,
+        "accessibility_score": 50
+      },
+      "demographics": {
+        "population": 45750,
+        "avg_income": "RM 6,000 - 10,000"
+      },
+      "market_analysis": {
+        "total_addressable_market": 45750,
+        "existing_supply": 2,
+        "avg_utilization": 0.85,
+        "unmet_demand": 5262.5,
+        "saturation_level": "underserved",
+        "recommendation": "OPPORTUNITY - Clear unmet demand. Good market entry conditions."
+      },
+      "monte_carlo": {
+        "p10": 157294.2933783276,
+        "p50": 292899.38678712596,
+        "p90": 468366.9222755332,
+        "mean": 305413,
+        "std_dev": 122394,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 173502,
+          "break_even_month": 2,
+          "year1_profit": 1562274,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 302400,
+          "break_even_month": 1,
+          "year1_profit": 3126300,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 478170,
+          "break_even_month": 1,
+          "year1_profit": 5244165,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 56,
+          "decrease": 46
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 45,
+          "decrease": 56
+        },
+        {
+          "factor": "competition",
+          "increase": 51,
+          "decrease": 50
+        },
+        {
+          "factor": "parking",
+          "increase": 51,
+          "decrease": 51
+        },
+        {
+          "factor": "demographics",
+          "increase": 54,
+          "decrease": 49
+        }
+      ],
+      "created_at": "2026-01-28T15:25:45.613Z",
+      "expires_at": "2026-02-27T15:25:45.613Z"
+    },
+    {
+      "id": "loc_1769615588660_tarzufc6j",
+      "lat": 3.1490270753684797,
+      "lng": 101.70131955566006,
+      "industry": "retail",
+      "weights": {
+        "foot_traffic": 0.35,
+        "rent_affordability": 0.2,
+        "competition": 0.2,
+        "parking": 0.15,
+        "demographics": 0.1
+      },
+      "base_score": 76,
+      "weighted_score": 73,
+      "breakdown": {
+        "foot_traffic_score": 75,
+        "demographic_score": 92,
+        "competition_score": 72,
+        "accessibility_score": 68
+      },
+      "demographics": {
+        "population": 28045,
+        "avg_income": "RM 4,500 - 7,500"
+      },
+      "market_analysis": {
+        "total_addressable_market": 28045,
+        "existing_supply": 3,
+        "avg_utilization": 0.85,
+        "unmet_demand": 0,
+        "saturation_level": "saturated",
+        "recommendation": "CAUTION - Market near capacity. Only enter with strong differentiation."
+      },
+      "monte_carlo": {
+        "p10": 81859.04200974734,
+        "p50": 147353.21864446846,
+        "p90": 234280.03196304105,
+        "mean": 153780,
+        "std_dev": 60920,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 88106,
+          "break_even_month": 3,
+          "year1_profit": 654387,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 153563,
+          "break_even_month": 2,
+          "year1_profit": 1446486,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 242821,
+          "break_even_month": 1,
+          "year1_profit": 2520898,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 73,
+          "decrease": 72
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 71,
+          "decrease": 74
+        },
+        {
+          "factor": "competition",
+          "increase": 73,
+          "decrease": 73
+        },
+        {
+          "factor": "parking",
+          "increase": 72,
+          "decrease": 73
+        },
+        {
+          "factor": "demographics",
+          "increase": 75,
+          "decrease": 71
+        }
+      ],
+      "created_at": "2026-01-28T15:53:08.660Z",
+      "expires_at": "2026-02-27T15:53:08.660Z"
+    },
+    {
+      "id": "loc_1769615828890_7vhto1tol",
+      "lat": 3.1432850867371087,
+      "lng": 101.69960294189121,
+      "industry": "cafe",
+      "weights": {
+        "foot_traffic": 0.39461883408071746,
+        "rent_affordability": 0.29147982062780264,
+        "competition": 0.13452914798206275,
+        "parking": 0.0896860986547085,
+        "demographics": 0.0896860986547085
+      },
+      "base_score": 63,
+      "weighted_score": 36,
+      "breakdown": {
+        "foot_traffic_score": 60,
+        "demographic_score": 85,
+        "competition_score": 56,
+        "accessibility_score": 54
+      },
+      "demographics": {
+        "population": 54760,
+        "avg_income": "RM 6,000 - 10,000"
+      },
+      "market_analysis": {
+        "total_addressable_market": 54760,
+        "existing_supply": 2,
+        "avg_utilization": 0.85,
+        "unmet_demand": 4214,
+        "saturation_level": "balanced",
+        "recommendation": "VIABLE - Limited unmet demand. Premium positioning required."
+      },
+      "monte_carlo": {
+        "p10": 99717.44567639015,
+        "p50": 181420.96773596326,
+        "p90": 288077.10464091477,
+        "mean": 189009,
+        "std_dev": 74508,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 108439,
+          "break_even_month": 3,
+          "year1_profit": 722049,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 189000,
+          "break_even_month": 1,
+          "year1_profit": 1711440,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 298856,
+          "break_even_month": 1,
+          "year1_profit": 3041043,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 40,
+          "decrease": 32
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 27,
+          "decrease": 45
+        },
+        {
+          "factor": "competition",
+          "increase": 38,
+          "decrease": 34
+        },
+        {
+          "factor": "parking",
+          "increase": 38,
+          "decrease": 34
+        },
+        {
+          "factor": "demographics",
+          "increase": 42,
+          "decrease": 31
+        }
+      ],
+      "created_at": "2026-01-28T15:57:08.890Z",
+      "expires_at": "2026-02-27T15:57:08.890Z"
+    },
+    {
+      "id": "loc_1769615843842_hh076f2yl",
+      "lat": 3.1275158809429513,
+      "lng": 101.69513974609083,
+      "industry": "cafe",
+      "weights": {
+        "foot_traffic": 0.39461883408071746,
+        "rent_affordability": 0.29147982062780264,
+        "competition": 0.13452914798206275,
+        "parking": 0.0896860986547085,
+        "demographics": 0.0896860986547085
+      },
+      "base_score": 68,
+      "weighted_score": 63,
+      "breakdown": {
+        "foot_traffic_score": 67,
+        "demographic_score": 95,
+        "competition_score": 61,
+        "accessibility_score": 52
+      },
+      "demographics": {
+        "population": 31381,
+        "avg_income": "RM 4,500 - 7,500"
+      },
+      "market_analysis": {
+        "total_addressable_market": 31381,
+        "existing_supply": 3,
+        "avg_utilization": 0.85,
+        "unmet_demand": 0,
+        "saturation_level": "saturated",
+        "recommendation": "CAUTION - Market near capacity. Only enter with strong differentiation."
+      },
+      "monte_carlo": {
+        "p10": 110263.77731566287,
+        "p50": 203459.07923386217,
+        "p90": 326642.88504101435,
+        "mean": 212814,
+        "std_dev": 85256,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 121090,
+          "break_even_month": 2,
+          "year1_profit": 1028171,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 211050,
+          "break_even_month": 1,
+          "year1_profit": 2116320,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 333723,
+          "break_even_month": 1,
+          "year1_profit": 3592708,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 64,
+          "decrease": 62
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 61,
+          "decrease": 65
+        },
+        {
+          "factor": "competition",
+          "increase": 63,
+          "decrease": 63
+        },
+        {
+          "factor": "parking",
+          "increase": 62,
+          "decrease": 64
+        },
+        {
+          "factor": "demographics",
+          "increase": 67,
+          "decrease": 60
+        }
+      ],
+      "created_at": "2026-01-28T15:57:23.842Z",
+      "expires_at": "2026-02-27T15:57:23.842Z"
+    },
+    {
+      "id": "loc_1769615846237_4tpjquk84",
+      "lat": 3.1373716624303256,
+      "lng": 101.71179089965489,
+      "industry": "cafe",
+      "weights": {
+        "foot_traffic": 0.39461883408071746,
+        "rent_affordability": 0.29147982062780264,
+        "competition": 0.13452914798206275,
+        "parking": 0.0896860986547085,
+        "demographics": 0.0896860986547085
+      },
+      "base_score": 82,
+      "weighted_score": 60,
+      "breakdown": {
+        "foot_traffic_score": 95,
+        "demographic_score": 63,
+        "competition_score": 80,
+        "accessibility_score": 91
+      },
+      "demographics": {
+        "population": 49227,
+        "avg_income": "RM 6,000 - 10,000"
+      },
+      "market_analysis": {
+        "total_addressable_market": 49227,
+        "existing_supply": 4,
+        "avg_utilization": 0.85,
+        "unmet_demand": 0,
+        "saturation_level": "saturated",
+        "recommendation": "CAUTION - Market near capacity. Only enter with strong differentiation."
+      },
+      "monte_carlo": {
+        "p10": 156859.1616318764,
+        "p50": 284412.3222977175,
+        "p90": 456590.31215533067,
+        "mean": 297122,
+        "std_dev": 119271,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 171695,
+          "break_even_month": 2,
+          "year1_profit": 1517645,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 299250,
+          "break_even_month": 1,
+          "year1_profit": 3067644,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 473189,
+          "break_even_month": 1,
+          "year1_profit": 5164581,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 66,
+          "decrease": 54
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 50,
+          "decrease": 69
+        },
+        {
+          "factor": "competition",
+          "increase": 62,
+          "decrease": 58
+        },
+        {
+          "factor": "parking",
+          "increase": 63,
+          "decrease": 57
+        },
+        {
+          "factor": "demographics",
+          "increase": 60,
+          "decrease": 60
+        }
+      ],
+      "created_at": "2026-01-28T15:57:26.237Z",
+      "expires_at": "2026-02-27T15:57:26.237Z"
+    },
+    {
+      "id": "loc_1769615848190_umri4y7ka",
+      "lat": 3.15836845188808,
+      "lng": 101.70355115356034,
+      "industry": "cafe",
+      "weights": {
+        "foot_traffic": 0.39461883408071746,
+        "rent_affordability": 0.29147982062780264,
+        "competition": 0.13452914798206275,
+        "parking": 0.0896860986547085,
+        "demographics": 0.0896860986547085
+      },
+      "base_score": 81,
+      "weighted_score": 65,
+      "breakdown": {
+        "foot_traffic_score": 96,
+        "demographic_score": 65,
+        "competition_score": 81,
+        "accessibility_score": 82
+      },
+      "demographics": {
+        "population": 43830,
+        "avg_income": "RM 6,000 - 10,000"
+      },
+      "market_analysis": {
+        "total_addressable_market": 43830,
+        "existing_supply": 4,
+        "avg_utilization": 0.85,
+        "unmet_demand": 0,
+        "saturation_level": "saturated",
+        "recommendation": "CAUTION - Market near capacity. Only enter with strong differentiation."
+      },
+      "monte_carlo": {
+        "p10": 157959.14189733923,
+        "p50": 289246.7902809694,
+        "p90": 465727.9360960173,
+        "mean": 303162,
+        "std_dev": 121779,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 173502,
+          "break_even_month": 2,
+          "year1_profit": 1574946,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 302400,
+          "break_even_month": 1,
+          "year1_profit": 3137820,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 478170,
+          "break_even_month": 1,
+          "year1_profit": 5255109,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 70,
+          "decrease": 60
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 57,
+          "decrease": 73
+        },
+        {
+          "factor": "competition",
+          "increase": 67,
+          "decrease": 63
+        },
+        {
+          "factor": "parking",
+          "increase": 67,
+          "decrease": 63
+        },
+        {
+          "factor": "demographics",
+          "increase": 65,
+          "decrease": 65
+        }
+      ],
+      "created_at": "2026-01-28T15:57:28.190Z",
+      "expires_at": "2026-02-27T15:57:28.190Z"
+    },
+    {
+      "id": "loc_1769615850311_goqrt8hss",
+      "lat": 3.1567401445903016,
+      "lng": 101.7073277038545,
+      "industry": "cafe",
+      "weights": {
+        "foot_traffic": 0.39461883408071746,
+        "rent_affordability": 0.29147982062780264,
+        "competition": 0.13452914798206275,
+        "parking": 0.0896860986547085,
+        "demographics": 0.0896860986547085
+      },
+      "base_score": 85,
+      "weighted_score": 79,
+      "breakdown": {
+        "foot_traffic_score": 86,
+        "demographic_score": 94,
+        "competition_score": 72,
+        "accessibility_score": 89
+      },
+      "demographics": {
+        "population": 27598,
+        "avg_income": "RM 4,500 - 7,500"
+      },
+      "market_analysis": {
+        "total_addressable_market": 27598,
+        "existing_supply": 3,
+        "avg_utilization": 0.85,
+        "unmet_demand": 0,
+        "saturation_level": "saturated",
+        "recommendation": "CAUTION - Market near capacity. Only enter with strong differentiation."
+      },
+      "monte_carlo": {
+        "p10": 143399.01111887267,
+        "p50": 260937.29038840183,
+        "p90": 414919.6120074686,
+        "mean": 271317,
+        "std_dev": 107194,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 155429,
+          "break_even_month": 2,
+          "year1_profit": 1465200,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 270900,
+          "break_even_month": 1,
+          "year1_profit": 2857212,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 428361,
+          "break_even_month": 1,
+          "year1_profit": 4749919,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 80,
+          "decrease": 78
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 77,
+          "decrease": 81
+        },
+        {
+          "factor": "competition",
+          "increase": 78,
+          "decrease": 80
+        },
+        {
+          "factor": "parking",
+          "increase": 80,
+          "decrease": 78
+        },
+        {
+          "factor": "demographics",
+          "increase": 81,
+          "decrease": 77
+        }
+      ],
+      "created_at": "2026-01-28T15:57:30.311Z",
+      "expires_at": "2026-02-27T15:57:30.311Z"
+    },
+    {
+      "id": "loc_1769615868365_xv9mkcxa2",
+      "lat": 3.1481700641487578,
+      "lng": 101.70973096313179,
+      "industry": "cafe",
+      "weights": {
+        "foot_traffic": 0.39461883408071746,
+        "rent_affordability": 0.29147982062780264,
+        "competition": 0.13452914798206275,
+        "parking": 0.0896860986547085,
+        "demographics": 0.0896860986547085
+      },
+      "base_score": 81,
+      "weighted_score": 76,
+      "breakdown": {
+        "foot_traffic_score": 95,
+        "demographic_score": 92,
+        "competition_score": 60,
+        "accessibility_score": 80
+      },
+      "demographics": {
+        "population": 31825,
+        "avg_income": "RM 4,500 - 7,500"
+      },
+      "market_analysis": {
+        "total_addressable_market": 31825,
+        "existing_supply": 3,
+        "avg_utilization": 0.85,
+        "unmet_demand": 0,
+        "saturation_level": "saturated",
+        "recommendation": "CAUTION - Market near capacity. Only enter with strong differentiation."
+      },
+      "monte_carlo": {
+        "p10": 155926.5253300124,
+        "p50": 285723.6309856655,
+        "p90": 460471.0946552453,
+        "mean": 298950,
+        "std_dev": 120428,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 171695,
+          "break_even_month": 2,
+          "year1_profit": 1632498,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 299250,
+          "break_even_month": 1,
+          "year1_profit": 3172056,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 473189,
+          "break_even_month": 1,
+          "year1_profit": 5263772,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 79,
+          "decrease": 73
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 72,
+          "decrease": 79
+        },
+        {
+          "factor": "competition",
+          "increase": 74,
+          "decrease": 78
+        },
+        {
+          "factor": "parking",
+          "increase": 76,
+          "decrease": 75
+        },
+        {
+          "factor": "demographics",
+          "increase": 78,
+          "decrease": 74
+        }
+      ],
+      "created_at": "2026-01-28T15:57:48.365Z",
+      "expires_at": "2026-02-27T15:57:48.365Z"
+    },
+    {
+      "id": "loc_1769615883441_8ft47gebw",
+      "lat": 3.1443135049360222,
+      "lng": 101.69874463500571,
+      "industry": "retail",
+      "weights": {
+        "foot_traffic": 0.35,
+        "rent_affordability": 0.2,
+        "competition": 0.2,
+        "parking": 0.15,
+        "demographics": 0.1
+      },
+      "base_score": 64,
+      "weighted_score": 59,
+      "breakdown": {
+        "foot_traffic_score": 62,
+        "demographic_score": 73,
+        "competition_score": 49,
+        "accessibility_score": 74
+      },
+      "demographics": {
+        "population": 32686,
+        "avg_income": "RM 4,500 - 7,500"
+      },
+      "market_analysis": {
+        "total_addressable_market": 32686,
+        "existing_supply": 2,
+        "avg_utilization": 0.85,
+        "unmet_demand": 1902.8999999999996,
+        "saturation_level": "balanced",
+        "recommendation": "VIABLE - Limited unmet demand. Premium positioning required."
+      },
+      "monte_carlo": {
+        "p10": 66126.65463342679,
+        "p50": 121231.09352573821,
+        "p90": 192038.04091464324,
+        "mean": 126064,
+        "std_dev": 50033,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 72835,
+          "break_even_month": 4,
+          "year1_profit": 440489,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 126945,
+          "break_even_month": 2,
+          "year1_profit": 1099224,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 200732,
+          "break_even_month": 1,
+          "year1_profit": 1989371,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 60,
+          "decrease": 59
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 58,
+          "decrease": 61
+        },
+        {
+          "factor": "competition",
+          "increase": 58,
+          "decrease": 61
+        },
+        {
+          "factor": "parking",
+          "increase": 61,
+          "decrease": 58
+        },
+        {
+          "factor": "demographics",
+          "increase": 61,
+          "decrease": 58
+        }
+      ],
+      "created_at": "2026-01-28T15:58:03.441Z",
+      "expires_at": "2026-02-27T15:58:03.441Z"
+    },
+    {
+      "id": "loc_1769615887862_ton7t0vvk",
+      "lat": 3.14731305222395,
+      "lng": 101.70423779906872,
+      "industry": "retail",
+      "weights": {
+        "foot_traffic": 0.35,
+        "rent_affordability": 0.2,
+        "competition": 0.2,
+        "parking": 0.15,
+        "demographics": 0.1
+      },
+      "base_score": 87,
+      "weighted_score": 85,
+      "breakdown": {
+        "foot_traffic_score": 96,
+        "demographic_score": 94,
+        "competition_score": 96,
+        "accessibility_score": 65
+      },
+      "demographics": {
+        "population": 26788,
+        "avg_income": "RM 4,500 - 7,500"
+      },
+      "market_analysis": {
+        "total_addressable_market": 26788,
+        "existing_supply": 4,
+        "avg_utilization": 0.85,
+        "unmet_demand": 0,
+        "saturation_level": "saturated",
+        "recommendation": "CAUTION - Market near capacity. Only enter with strong differentiation."
+      },
+      "monte_carlo": {
+        "p10": 105047.7315465411,
+        "p50": 187277.42925675778,
+        "p90": 297887.2615686517,
+        "mean": 196205,
+        "std_dev": 77645,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 112776,
+          "break_even_month": 2,
+          "year1_profit": 958715,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 196560,
+          "break_even_month": 1,
+          "year1_profit": 1969992,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 310811,
+          "break_even_month": 1,
+          "year1_profit": 3343934,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 87,
+          "decrease": 84
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 83,
+          "decrease": 88
+        },
+        {
+          "factor": "competition",
+          "increase": 87,
+          "decrease": 84
+        },
+        {
+          "factor": "parking",
+          "increase": 83,
+          "decrease": 88
+        },
+        {
+          "factor": "demographics",
+          "increase": 86,
+          "decrease": 84
+        }
+      ],
+      "created_at": "2026-01-28T15:58:07.862Z",
+      "expires_at": "2026-02-27T15:58:07.862Z"
+    },
+    {
+      "id": "loc_1769616207212_fob399vv1",
+      "lat": 3.1419138608946895,
+      "lng": 101.69496808471371,
+      "industry": "retail",
+      "weights": {
+        "foot_traffic": 0.1763671573910584,
+        "rent_affordability": 0.5968750688204382,
+        "competition": 0.10078123279489046,
+        "parking": 0.07558592459616782,
+        "demographics": 0.05039061639744523
+      },
+      "base_score": 76,
+      "weighted_score": 74,
+      "breakdown": {
+        "foot_traffic_score": 76,
+        "demographic_score": 79,
+        "competition_score": 88,
+        "accessibility_score": 63
+      },
+      "demographics": {
+        "population": 25408,
+        "avg_income": "RM 4,500 - 7,500"
+      },
+      "market_analysis": {
+        "total_addressable_market": 25408,
+        "existing_supply": 4,
+        "avg_utilization": 0.85,
+        "unmet_demand": 0,
+        "saturation_level": "saturated",
+        "recommendation": "CAUTION - Market near capacity. Only enter with strong differentiation."
+      },
+      "monte_carlo": {
+        "p10": 81937.64663792515,
+        "p50": 148586.55001042376,
+        "p90": 237236.71616746363,
+        "mean": 155238,
+        "std_dev": 62060,
+        "bankruptcy_probability": 0
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 89281,
+          "break_even_month": 3,
+          "year1_profit": 685882,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 155610,
+          "break_even_month": 2,
+          "year1_profit": 1486872,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 246058,
+          "break_even_month": 1,
+          "year1_profit": 2574774,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          20,
+          35,
+          55,
+          75,
+          85,
+          90,
+          95,
+          90,
+          85,
+          80,
+          85,
+          90,
+          95,
+          85,
+          60,
+          30,
+          10,
+          5
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "10am-10pm (Weekend heavy)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 74,
+          "decrease": 74
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 73,
+          "decrease": 74
+        },
+        {
+          "factor": "competition",
+          "increase": 76,
+          "decrease": 72
+        },
+        {
+          "factor": "parking",
+          "increase": 73,
+          "decrease": 75
+        },
+        {
+          "factor": "demographics",
+          "increase": 75,
+          "decrease": 74
+        }
+      ],
+      "created_at": "2026-01-28T16:03:27.212Z",
+      "expires_at": "2026-02-27T16:03:27.212Z"
+    },
+    {
+      "id": "loc_1769616538444_8f5r2ayr9",
+      "lat": 3.141656755848473,
+      "lng": 101.7078426879836,
+      "industry": "fnb",
+      "weights": {
+        "foot_traffic": 0.4,
+        "rent_affordability": 0.25,
+        "competition": 0.15,
+        "parking": 0.1,
+        "demographics": 0.1
+      },
+      "base_score": 77,
+      "weighted_score": 78,
+      "breakdown": {
+        "foot_traffic_score": 80,
+        "demographic_score": 70,
+        "competition_score": 96,
+        "accessibility_score": 64
+      },
+      "demographics": {
+        "population": 25661,
+        "avg_income": "RM 4,500 - 7,500"
+      },
+      "market_analysis": {
+        "total_addressable_market": 25661,
+        "existing_supply": 4,
+        "avg_utilization": 0.85,
+        "unmet_demand": 0,
+        "saturation_level": "saturated",
+        "recommendation": "CAUTION - Market near capacity. Only enter with strong differentiation."
+      },
+      "monte_carlo": {
+        "p10": 37160.83146448517,
+        "p50": 67736.13901687934,
+        "p90": 107786.65739593212,
+        "mean": 70432,
+        "std_dev": 27964,
+        "bankruptcy_probability": 1
+      },
+      "scenarios": [
+        {
+          "name": "Conservative",
+          "monthly_revenue": 40484,
+          "break_even_month": 8,
+          "year1_profit": 98650,
+          "verdict": "✓ Viable"
+        },
+        {
+          "name": "Baseline",
+          "monthly_revenue": 70560,
+          "break_even_month": 3,
+          "year1_profit": 464760,
+          "verdict": "✓ Excellent"
+        },
+        {
+          "name": "Optimistic",
+          "monthly_revenue": 111573,
+          "break_even_month": 2,
+          "year1_profit": 959514,
+          "verdict": "✓ Excellent"
+        }
+      ],
+      "temporal": {
+        "hourly_heat": [
+          10,
+          10,
+          10,
+          10,
+          15,
+          30,
+          60,
+          80,
+          75,
+          60,
+          55,
+          70,
+          75,
+          65,
+          60,
+          65,
+          75,
+          85,
+          80,
+          60,
+          40,
+          25,
+          15,
+          10
+        ],
+        "weekday_vs_weekend": {
+          "mon": 85,
+          "tue": 90,
+          "wed": 95,
+          "thu": 90,
+          "fri": 100,
+          "sat": 110,
+          "sun": 95
+        },
+        "seasonal_index": {
+          "ramadan": 0.7,
+          "raya": 0.4,
+          "school_holiday": 1.2,
+          "monsoon": 0.9,
+          "normal": 1
+        },
+        "recommended_hours": "7am-9pm (Steady traffic)"
+      },
+      "sensitivity": [
+        {
+          "factor": "foot_traffic",
+          "increase": 78,
+          "decrease": 77
+        },
+        {
+          "factor": "rent_affordability",
+          "increase": 77,
+          "decrease": 78
+        },
+        {
+          "factor": "competition",
+          "increase": 80,
+          "decrease": 75
+        },
+        {
+          "factor": "parking",
+          "increase": 76,
+          "decrease": 79
+        },
+        {
+          "factor": "demographics",
+          "increase": 77,
+          "decrease": 78
+        }
+      ],
+      "created_at": "2026-01-28T16:08:58.444Z",
+      "expires_at": "2026-02-27T16:08:58.445Z"
+    },
+    {
+      "id": "loc_1769616579076_i02lucvxm",
+      "lat": 3.1424280707971377,
+      "lng": 101.70672688903358,
+      "score": 64,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 72,
+        "demographic_score": 59,
+        "competition_score": 66,
+        "accessibility_score": 59
+      },
+      "demographics": {
+        "population": 40398,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 22,
+          "26-35": 36,
+          "36-50": 34,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 1920,
+        "conversion_rate": "4.0%",
+        "daily_customers": 76,
+        "avg_ticket": 45,
+        "monthly_revenue": 103680,
+        "estimated_monthly_rent": 22394,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [
+        {
+          "type": "beginner_risk",
+          "severity": "high",
+          "message": "High risk location - experienced operators only",
+          "icon": "🛑"
+        }
+      ],
+      "created_at": "2026-01-28T16:09:39.076Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 10,394 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": true
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:09:39.076Z"
+    },
+    {
+      "id": "loc_1769616596011_k2eve4v1d",
+      "lat": 3.134114979682977,
+      "lng": 101.70440946044585,
+      "score": 77,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 94,
+        "demographic_score": 77,
+        "competition_score": 63,
+        "accessibility_score": 65
+      },
+      "demographics": {
+        "population": 26664,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 34,
+          "26-35": 47,
+          "36-50": 26,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2310,
+        "conversion_rate": "4.0%",
+        "daily_customers": 92,
+        "avg_ticket": 45,
+        "monthly_revenue": 124740,
+        "estimated_monthly_rent": 26943,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:09:56.011Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 14,943 over your safe budget. If sales are slow, you might struggle to pay rent.",
+          "Great location for impulse purchases! Make sure your storefront is attractive."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": true
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:09:56.011Z"
+    },
+    {
+      "id": "loc_1769616599261_re3gd40mj",
+      "lat": 3.151598104796534,
+      "lng": 101.69385228576363,
+      "score": 76,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 79,
+        "demographic_score": 83,
+        "competition_score": 55,
+        "accessibility_score": 83
+      },
+      "demographics": {
+        "population": 39457,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 24,
+          "26-35": 39,
+          "36-50": 30,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2280,
+        "conversion_rate": "4.0%",
+        "daily_customers": 91,
+        "avg_ticket": 45,
+        "monthly_revenue": 123120,
+        "estimated_monthly_rent": 26593,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:09:59.261Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 14,593 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": false
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:09:59.261Z"
+    },
+    {
+      "id": "loc_1769616600299_ia8sc2ntu",
+      "lat": 3.143542191382167,
+      "lng": 101.68106351317903,
+      "score": 67,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 80,
+        "demographic_score": 55,
+        "competition_score": 52,
+        "accessibility_score": 78
+      },
+      "demographics": {
+        "population": 51821,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 20,
+          "26-35": 40,
+          "36-50": 37,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2010,
+        "conversion_rate": "4.0%",
+        "daily_customers": 80,
+        "avg_ticket": 45,
+        "monthly_revenue": 108540,
+        "estimated_monthly_rent": 23444,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:00.299Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 11,444 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": false
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:00.299Z"
+    },
+    {
+      "id": "loc_1769616601003_m79rafuag",
+      "lat": 3.128201503526583,
+      "lng": 101.67763028564121,
+      "score": 82,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 83,
+        "demographic_score": 89,
+        "competition_score": 94,
+        "accessibility_score": 61
+      },
+      "demographics": {
+        "population": 47029,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 28,
+          "26-35": 41,
+          "36-50": 37,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2460,
+        "conversion_rate": "4.0%",
+        "daily_customers": 98,
+        "avg_ticket": 45,
+        "monthly_revenue": 132840,
+        "estimated_monthly_rent": 28693,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:01.003Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 16,693 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": true
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:01.003Z"
+    },
+    {
+      "id": "loc_1769616607980_2sflm62rf",
+      "lat": 3.143542191382167,
+      "lng": 101.70217786254568,
+      "score": 75,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 82,
+        "demographic_score": 73,
+        "competition_score": 50,
+        "accessibility_score": 95
+      },
+      "demographics": {
+        "population": 47987,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 32,
+          "26-35": 41,
+          "36-50": 28,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2250,
+        "conversion_rate": "4.0%",
+        "daily_customers": 90,
+        "avg_ticket": 45,
+        "monthly_revenue": 121500,
+        "estimated_monthly_rent": 26244,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:07.980Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 14,244 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": false
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:07.980Z"
+    },
+    {
+      "id": "loc_1769616610206_8408ksu0k",
+      "lat": 3.084894870567666,
+      "lng": 101.64653451678083,
+      "score": 72,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 77,
+        "demographic_score": 66,
+        "competition_score": 93,
+        "accessibility_score": 50
+      },
+      "demographics": {
+        "population": 29252,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 27,
+          "26-35": 38,
+          "36-50": 30,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2160,
+        "conversion_rate": "4.0%",
+        "daily_customers": 86,
+        "avg_ticket": 45,
+        "monthly_revenue": 116640,
+        "estimated_monthly_rent": 25194,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:10.206Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 13,194 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": true
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:10.206Z"
+    },
+    {
+      "id": "loc_1769616612031_6fpni8yce",
+      "lat": 3.0727038198116503,
+      "lng": 101.71110770923525,
+      "score": 77,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 85,
+        "demographic_score": 62,
+        "competition_score": 80,
+        "accessibility_score": 80
+      },
+      "demographics": {
+        "population": 28075,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 25,
+          "26-35": 42,
+          "36-50": 32,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2310,
+        "conversion_rate": "4.0%",
+        "daily_customers": 92,
+        "avg_ticket": 45,
+        "monthly_revenue": 124740,
+        "estimated_monthly_rent": 26943,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:12.031Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 14,943 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": false
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:12.031Z"
+    },
+    {
+      "id": "loc_1769616613107_4oeg75eul",
+      "lat": 3.057739372593929,
+      "lng": 101.77536349115951,
+      "score": 62,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 67,
+        "demographic_score": 66,
+        "competition_score": 46,
+        "accessibility_score": 69
+      },
+      "demographics": {
+        "population": 48423,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 27,
+          "26-35": 33,
+          "36-50": 27,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 1860,
+        "conversion_rate": "4.0%",
+        "daily_customers": 74,
+        "avg_ticket": 45,
+        "monthly_revenue": 100440,
+        "estimated_monthly_rent": 21695,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [
+        {
+          "type": "high_competition",
+          "severity": "high",
+          "message": "Many competitors nearby - you'll need a strong differentiator",
+          "icon": "⚠️"
+        },
+        {
+          "type": "low_traffic",
+          "severity": "medium",
+          "message": "Lower foot traffic - budget more for marketing",
+          "icon": "💡"
+        },
+        {
+          "type": "beginner_risk",
+          "severity": "high",
+          "message": "High risk location - experienced operators only",
+          "icon": "🛑"
+        }
+      ],
+      "created_at": "2026-01-28T16:10:13.107Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 9,695 over your safe budget. If sales are slow, you might struggle to pay rent.",
+          "Lots of similar businesses nearby. Ask yourself: Why would customers choose you over them?"
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Write down 3 ways you'll be different from competitors",
+            "checked": false,
+            "critical": true
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:13.107Z"
+    },
+    {
+      "id": "loc_1769616614187_5avi8mv2x",
+      "lat": 3.079513170873909,
+      "lng": 101.80146814521669,
+      "score": 87,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 89,
+        "demographic_score": 99,
+        "competition_score": 63,
+        "accessibility_score": 95
+      },
+      "demographics": {
+        "population": 30488,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 34,
+          "26-35": 44,
+          "36-50": 33,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2610,
+        "conversion_rate": "4.0%",
+        "daily_customers": 104,
+        "avg_ticket": 45,
+        "monthly_revenue": 140940,
+        "estimated_monthly_rent": 30443,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:14.187Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 18,443 over your safe budget. If sales are slow, you might struggle to pay rent.",
+          "Great location for impulse purchases! Make sure your storefront is attractive."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": false
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:14.187Z"
+    },
+    {
+      "id": "loc_1769616615657_bj76krlzb",
+      "lat": 3.1195921377570386,
+      "lng": 101.8181586665342,
+      "score": 74,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 81,
+        "demographic_score": 56,
+        "competition_score": 88,
+        "accessibility_score": 73
+      },
+      "demographics": {
+        "population": 25183,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 21,
+          "26-35": 40,
+          "36-50": 28,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2220,
+        "conversion_rate": "4.0%",
+        "daily_customers": 88,
+        "avg_ticket": 45,
+        "monthly_revenue": 119880,
+        "estimated_monthly_rent": 25894,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:15.657Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 13,894 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": false
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:15.657Z"
+    },
+    {
+      "id": "loc_1769616616867_yd1uxptf1",
+      "lat": 3.1503280763405854,
+      "lng": 101.8009731567642,
+      "score": 84,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 69,
+        "demographic_score": 99,
+        "competition_score": 87,
+        "accessibility_score": 91
+      },
+      "demographics": {
+        "population": 38228,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 34,
+          "26-35": 34,
+          "36-50": 27,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2520,
+        "conversion_rate": "4.0%",
+        "daily_customers": 100,
+        "avg_ticket": 45,
+        "monthly_revenue": 136080,
+        "estimated_monthly_rent": 29393,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [
+        {
+          "type": "low_traffic",
+          "severity": "medium",
+          "message": "Lower foot traffic - budget more for marketing",
+          "icon": "💡"
+        }
+      ],
+      "created_at": "2026-01-28T16:10:16.867Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 17,393 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": false
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:16.867Z"
+    },
+    {
+      "id": "loc_1769616617768_b6jlzry8t",
+      "lat": 3.1321649511411067,
+      "lng": 101.76150527154397,
+      "score": 71,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 76,
+        "demographic_score": 80,
+        "competition_score": 53,
+        "accessibility_score": 70
+      },
+      "demographics": {
+        "population": 25050,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 21,
+          "26-35": 38,
+          "36-50": 30,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2130,
+        "conversion_rate": "4.0%",
+        "daily_customers": 85,
+        "avg_ticket": 45,
+        "monthly_revenue": 115020,
+        "estimated_monthly_rent": 24844,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:17.768Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 12,844 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": false
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:17.768Z"
+    },
+    {
+      "id": "loc_1769616618410_iku5ibaav",
+      "lat": 3.1439061921521727,
+      "lng": 101.75659622753028,
+      "score": 68,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 95,
+        "demographic_score": 62,
+        "competition_score": 44,
+        "accessibility_score": 56
+      },
+      "demographics": {
+        "population": 45265,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 25,
+          "26-35": 47,
+          "36-50": 26,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2040,
+        "conversion_rate": "4.0%",
+        "daily_customers": 81,
+        "avg_ticket": 45,
+        "monthly_revenue": 110160,
+        "estimated_monthly_rent": 23794,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [
+        {
+          "type": "high_competition",
+          "severity": "high",
+          "message": "Many competitors nearby - you'll need a strong differentiator",
+          "icon": "⚠️"
+        }
+      ],
+      "created_at": "2026-01-28T16:10:18.410Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 11,794 over your safe budget. If sales are slow, you might struggle to pay rent.",
+          "Lots of similar businesses nearby. Ask yourself: Why would customers choose you over them?",
+          "Great location for impulse purchases! Make sure your storefront is attractive."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Write down 3 ways you'll be different from competitors",
+            "checked": false,
+            "critical": true
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:18.410Z"
+    },
+    {
+      "id": "loc_1769616619857_ttabvmszs",
+      "lat": 3.1875732628067084,
+      "lng": 101.70320006922555,
+      "score": 82,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 85,
+        "demographic_score": 92,
+        "competition_score": 84,
+        "accessibility_score": 66
+      },
+      "demographics": {
+        "population": 49915,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 30,
+          "26-35": 42,
+          "36-50": 26,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2460,
+        "conversion_rate": "4.0%",
+        "daily_customers": 98,
+        "avg_ticket": 45,
+        "monthly_revenue": 132840,
+        "estimated_monthly_rent": 28693,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:19.857Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 16,693 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": true
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:19.857Z"
+    },
+    {
+      "id": "loc_1769616620383_enl1mnill",
+      "lat": 3.2255904726588227,
+      "lng": 101.7129339945979,
+      "score": 84,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 93,
+        "demographic_score": 75,
+        "competition_score": 98,
+        "accessibility_score": 68
+      },
+      "demographics": {
+        "population": 41420,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 33,
+          "26-35": 46,
+          "36-50": 32,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2520,
+        "conversion_rate": "4.0%",
+        "daily_customers": 100,
+        "avg_ticket": 45,
+        "monthly_revenue": 136080,
+        "estimated_monthly_rent": 29393,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:20.383Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 17,393 over your safe budget. If sales are slow, you might struggle to pay rent.",
+          "Great location for impulse purchases! Make sure your storefront is attractive."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": true
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:20.383Z"
+    },
+    {
+      "id": "loc_1769616621135_zrkychuxs",
+      "lat": 3.2356144829351052,
+      "lng": 101.64632150411433,
+      "score": 81,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 91,
+        "demographic_score": 71,
+        "competition_score": 84,
+        "accessibility_score": 77
+      },
+      "demographics": {
+        "population": 31693,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 31,
+          "26-35": 45,
+          "36-50": 34,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2430,
+        "conversion_rate": "4.0%",
+        "daily_customers": 97,
+        "avg_ticket": 45,
+        "monthly_revenue": 131220,
+        "estimated_monthly_rent": 28343,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:21.135Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 16,343 over your safe budget. If sales are slow, you might struggle to pay rent.",
+          "Great location for impulse purchases! Make sure your storefront is attractive."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": false
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:21.135Z"
+    },
+    {
+      "id": "loc_1769616621748_b4wdz565n",
+      "lat": 3.203028709631795,
+      "lng": 101.62341815029555,
+      "score": 77,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 90,
+        "demographic_score": 86,
+        "competition_score": 68,
+        "accessibility_score": 52
+      },
+      "demographics": {
+        "population": 45132,
+        "avg_income": "RM 6,000 - 10,000",
+        "age_distribution": {
+          "18-25": 25,
+          "26-35": 45,
+          "36-50": 28,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2310,
+        "conversion_rate": "4.0%",
+        "daily_customers": 92,
+        "avg_ticket": 45,
+        "monthly_revenue": 124740,
+        "estimated_monthly_rent": 26943,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:21.748Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 14,943 over your safe budget. If sales are slow, you might struggle to pay rent.",
+          "Great location for impulse purchases! Make sure your storefront is attractive."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": true
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:21.748Z"
+    },
+    {
+      "id": "loc_1769616623525_mh3dwuaie",
+      "lat": 3.260999668775341,
+      "lng": 101.56445054585737,
+      "score": 78,
+      "industry": "restaurant",
+      "breakdown": {
+        "foot_traffic_score": 83,
+        "demographic_score": 90,
+        "competition_score": 70,
+        "accessibility_score": 66
+      },
+      "demographics": {
+        "population": 25790,
+        "avg_income": "RM 4,500 - 7,500",
+        "age_distribution": {
+          "18-25": 28,
+          "26-35": 41,
+          "36-50": 29,
+          "50+": 15
+        }
+      },
+      "revenue_projection": {
+        "daily_foot_traffic": 2340,
+        "conversion_rate": "4.0%",
+        "daily_customers": 93,
+        "avg_ticket": 45,
+        "monthly_revenue": 126360,
+        "estimated_monthly_rent": 27293,
+        "rent_to_revenue_ratio": "21.6%"
+      },
+      "risks": [],
+      "created_at": "2026-01-28T16:10:23.525Z",
+      "rookie_guidance": {
+        "verdict": "risky",
+        "one_sentence_summary": "Be careful - this has some red flags for your situation.",
+        "specific_advice": [
+          "Rent is RM 15,293 over your safe budget. If sales are slow, you might struggle to pay rent."
+        ],
+        "budget_status": "over_budget",
+        "experience_match": "suitable",
+        "checklist": [
+          {
+            "text": "⚠️ Negotiate rent down or look elsewhere",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Visit at 8am, 2pm, and 7pm to see real crowds",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Count how many similar shops are within 200m",
+            "checked": false,
+            "critical": true
+          },
+          {
+            "text": "Ask neighboring shops: \"Business good?\"",
+            "checked": false,
+            "critical": false
+          },
+          {
+            "text": "Check parking availability during peak hours",
+            "checked": false,
+            "critical": true
+          }
+        ]
+      },
+      "expires_at": "2026-02-27T16:10:23.525Z"
+    }
+  ],
+  "last_updated": "2026-01-28T19:11:27.694Z",
+  "comparisons": [
+    {
+      "id": "comp_1769626519317",
+      "name": "Cost-Conscious Startup Analysis",
+      "strategy": "budget",
+      "location_ids": [
+        "1769584832131",
+        "1769589847917",
+        "1769584839967"
+      ],
+      "locations": [
+        {
+          "id": "1769584832131",
+          "name": "KL Sentral",
+          "score": 99,
+          "weighted_score": 99,
+          "address": "Kuala Lumpur, Malaysia"
+        },
+        {
+          "id": "1769589847917",
+          "name": "Kuantang",
+          "score": 89,
+          "weighted_score": 45,
+          "address": "Kuantan, Pahang, Malaysia"
+        },
+        {
+          "id": "1769584839967",
+          "name": "Bangsar",
+          "score": 86,
+          "weighted_score": 85,
+          "address": "Kuala Lumpur, Malaysia"
+        }
+      ],
+      "winner_id": "1769584832131",
+      "winner_name": "KL Sentral",
+      "recommendation": {
+        "weighted_score": 99,
+        "reasoning": [
+          "High foot traffic"
+        ],
+        "risk_factors": []
+      },
+      "created_at": "2026-01-28T18:55:19.317Z"
+    },
+    {
+      "id": "comp_1769626560539",
+      "name": "ft1",
+      "strategy": "premium",
+      "location_ids": [
+        "proj_1769616593762",
+        "proj_1769616606364"
+      ],
+      "locations": [
+        {
+          "id": "proj_1769616593762",
+          "name": "50150",
+          "score": 64,
+          "weighted_score": 63
+        },
+        {
+          "id": "proj_1769616606364",
+          "name": "59000",
+          "score": 82,
+          "weighted_score": 84
+        }
+      ],
+      "winner_id": "proj_1769616606364",
+      "winner_name": "59000",
+      "recommendation": {
+        "weighted_score": 84,
+        "reasoning": [
+          "High foot traffic"
+        ],
+        "risk_factors": []
+      },
+      "created_at": "2026-01-28T18:56:00.539Z"
+    },
+    {
+      "id": "comp_1769626736817",
+      "name": "Balanced Analysis Analysis",
+      "strategy": "balanced",
+      "location_ids": [
+        "proj_1769616606364",
+        "proj_1769616593762"
+      ],
+      "locations": [
+        {
+          "id": "proj_1769616606364",
+          "name": "59000",
+          "score": 82,
+          "weighted_score": 82,
+          "breakdown": {
+            "foot_traffic_score": 83,
+            "demographic_score": 89,
+            "competition_score": 94,
+            "accessibility_score": 61
+          }
+        },
+        {
+          "id": "proj_1769616593762",
+          "name": "50150",
+          "score": 64,
+          "weighted_score": 65,
+          "breakdown": {
+            "foot_traffic_score": 72,
+            "demographic_score": 59,
+            "competition_score": 66,
+            "accessibility_score": 59
+          }
+        }
+      ],
+      "winner_id": "proj_1769616606364",
+      "winner_name": "59000",
+      "recommendation": {
+        "weighted_score": 82,
+        "winner_id": "proj_1769616606364",
+        "winner_name": "59000",
+        "strategy_used": "balanced",
+        "summary": "59000 scores highest (82) using balanced strategy. High foot traffic (83/100) supports impulse purchases",
+        "reasoning": [
+          "High foot traffic (83/100) supports impulse purchases",
+          "Strong demographic match (89/100) for target market"
+        ],
+        "risk_factors": [],
+        "all_scores": [
+          {
+            "name": "59000",
+            "weighted": 82,
+            "original": 82
+          },
+          {
+            "name": "50150",
+            "weighted": 65,
+            "original": 64
+          }
+        ]
+      },
+      "created_at": "2026-01-28T18:58:56.818Z"
+    },
+    {
+      "id": "comp_1769626764119",
+      "name": "Transit/Commuter Focused Analysis",
+      "strategy": "transit",
+      "location_ids": [
+        "1769584832131",
+        "1769584839967"
+      ],
+      "locations": [
+        {
+          "id": "1769584832131",
+          "name": "KL Sentral",
+          "score": 99,
+          "weighted_score": 99,
+          "address": "Kuala Lumpur, Malaysia",
+          "breakdown": {
+            "foot_traffic_score": 99,
+            "demographic_score": 95,
+            "competition_score": 86,
+            "accessibility_score": 100
+          }
+        },
+        {
+          "id": "1769584839967",
+          "name": "Bangsar",
+          "score": 86,
+          "weighted_score": 85,
+          "address": "Kuala Lumpur, Malaysia",
+          "breakdown": {
+            "foot_traffic_score": 84,
+            "demographic_score": 86,
+            "competition_score": 84,
+            "accessibility_score": 85
+          }
+        }
+      ],
+      "winner_id": "1769584832131",
+      "winner_name": "KL Sentral",
+      "recommendation": {
+        "weighted_score": 99,
+        "winner_id": "1769584832131",
+        "winner_name": "KL Sentral",
+        "strategy_used": "transit",
+        "summary": "KL Sentral scores highest (99) using transit strategy. High foot traffic (99/100) supports impulse purchases",
+        "reasoning": [
+          "High foot traffic (99/100) supports impulse purchases",
+          "Strong demographic match (95/100) for target market",
+          "Excellent accessibility (100/100) via transit"
+        ],
+        "risk_factors": [],
+        "all_scores": [
+          {
+            "name": "KL Sentral",
+            "weighted": 99,
+            "original": 99
+          },
+          {
+            "name": "Bangsar",
+            "weighted": 85,
+            "original": 86
+          }
+        ]
+      },
+      "created_at": "2026-01-28T18:59:24.119Z"
+    },
+    {
+      "id": "comp_1769627343365",
+      "type": "comparison",
+      "name": "Cost-Conscious Analysis",
+      "strategy": "budget",
+      "location_ids": [
+        "1769589847917",
+        "1769584839967"
+      ],
+      "locations": [
+        {
+          "id": "1769589847917",
+          "name": "Kuantang",
+          "score": 89,
+          "weighted_score": 45,
+          "address": "Kuantan, Pahang, Malaysia"
+        },
+        {
+          "id": "1769584839967",
+          "name": "Bangsar",
+          "score": 86,
+          "weighted_score": 85,
+          "address": "Kuala Lumpur, Malaysia",
+          "breakdown": {
+            "foot_traffic_score": 84,
+            "demographic_score": 86,
+            "competition_score": 84,
+            "accessibility_score": 85
+          }
+        }
+      ],
+      "winner_id": "1769584839967",
+      "winner_name": "Bangsar",
+      "recommendation": {
+        "weighted_score": 85,
+        "strategy_used": "budget",
+        "reasoning": [
+          "High foot traffic (84/100) supports volume model",
+          "Premium demographic match (86/100)",
+          "Transit accessibility (85/100)"
+        ],
+        "summary": "Bangsar is recommended with weighted score 85 using budget strategy.",
+        "risk_factors": [],
+        "all_scores": [
+          {
+            "name": "Kuantang",
+            "weighted": 45,
+            "original": 89
+          },
+          {
+            "name": "Bangsar",
+            "weighted": 85,
+            "original": 86
+          }
+        ]
+      },
+      "created_at": "2026-01-28T19:09:03.365Z",
+      "updated_at": "2026-01-28T19:09:03.365Z"
+    },
+    {
+      "id": "comp_1769627487694",
+      "type": "comparison",
+      "name": "KL Sentral vs Bangsar",
+      "strategy": "premium",
+      "location_ids": [
+        "1769584832131",
+        "1769584839967"
+      ],
+      "locations": [
+        {
+          "id": "1769584832131",
+          "name": "KL Sentral",
+          "score": 99,
+          "weighted_score": 97,
+          "address": "Kuala Lumpur, Malaysia",
+          "breakdown": {
+            "foot_traffic_score": 99,
+            "demographic_score": 95,
+            "competition_score": 86,
+            "accessibility_score": 100
+          }
+        },
+        {
+          "id": "1769584839967",
+          "name": "Bangsar",
+          "score": 86,
+          "weighted_score": 86,
+          "address": "Kuala Lumpur, Malaysia",
+          "breakdown": {
+            "foot_traffic_score": 84,
+            "demographic_score": 86,
+            "competition_score": 84,
+            "accessibility_score": 85
+          }
+        }
+      ],
+      "winner_id": "1769584832131",
+      "winner_name": "KL Sentral",
+      "recommendation": {
+        "weighted_score": 97,
+        "strategy_used": "premium",
+        "reasoning": [
+          "High foot traffic (99/100) supports volume model",
+          "Premium demographic match (95/100)",
+          "Transit accessibility (100/100)"
+        ],
+        "summary": "KL Sentral is recommended with weighted score 97 using premium strategy.",
+        "risk_factors": [],
+        "all_scores": [
+          {
+            "name": "KL Sentral",
+            "weighted": 97,
+            "original": 99
+          },
+          {
+            "name": "Bangsar",
+            "weighted": 86,
+            "original": 86
+          }
+        ]
+      },
+      "created_at": "2026-01-28T19:11:27.694Z",
+      "updated_at": "2026-01-28T19:11:27.694Z"
+    }
+  ]
+}

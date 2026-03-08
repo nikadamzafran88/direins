@@ -1,26 +1,162 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Colors */
+  --color-purple-950: #0a0514;
+  --color-purple-900: #1a0b2e;
+  --color-purple-800: #2d1b4e;
+  --color-purple-700: #4a306d;
+  --color-purple-600: #6b4c8f;
+  --color-purple-500: #8b5fbf;
+  --color-purple-400: #a78cc7;
+  --color-purple-300: #c4b5e0;
+  --color-purple-200: #ddd0f0;
+  --color-purple-100: #f0ebf8;
+  --color-purple-50: #faf8fc;
+
+  /* Font Families */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'SF Mono', Monaco, Consolas, monospace;
+
+  /* Font Sizes */
+  --font-size-2xs: 9px;
+  --font-size-xs: 10px;
+  --font-size-sm: 11px;
+  --font-size-base: 13px;
+  --font-size-lg: 14px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 36px;
+  --font-size-4xl: 48px;
+
+  /* Letter Spacing */
+  --letter-spacing-tightest: -0.04em;
+  --letter-spacing-tighter: -0.02em;
+  --letter-spacing-wide: 0.1em;
+  --letter-spacing-wider: 0.15em;
+  --letter-spacing-widest: 0.2em;
+
+  /* Border Radius - all zero for Swiss design */
+  --radius-none: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Swiss Design Reset */
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "kern" 1, "liga" 1;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #1a0b2e;
+  font-family: var(--font-sans);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+/* Swiss Typography Scale */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+/* Grid Lines Helper */
+.grid-lines {
+  background-image: 
+    linear-gradient(to right, rgba(74, 48, 109, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(74, 48, 109, 0.1) 1px, transparent 1px);
+  background-size: calc(100% / 12) 100%, 100% 100%;
+}
+
+/* Technical/Mono Text */
+.font-mono {
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
+
+/* Selection Color */
+::selection {
+  background-color: #1a0b2e;
+  color: #ffffff;
+}
+
+/* Scrollbar Minimal */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0ebf8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a306d;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2d1b4e;
+}
+
+/* Swiss Button Base - using CSS instead of @apply for v4 compatibility */
+@layer components {
+  .btn-swiss {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: var(--letter-spacing-widest);
+    border: 1px solid var(--color-purple-900);
+    color: var(--color-purple-900);
+    background-color: #ffffff;
+    transition: color 200ms, background-color 200ms;
+  }
+  
+  .btn-swiss:hover {
+    background-color: var(--color-purple-900);
+    color: #ffffff;
+  }
+  
+  .btn-swiss-filled {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: var(--letter-spacing-widest);
+    background-color: var(--color-purple-900);
+    color: #ffffff;
+    border: 1px solid var(--color-purple-900);
+    transition: background-color 200ms;
+  }
+  
+  .btn-swiss-filled:hover {
+    background-color: var(--color-purple-800);
+  }
+}
+
+/* Mapbox fixes */
+.mapboxgl-map {
+  width: 100%;
+  height: 100%;
+}
+
+.mapboxgl-canvas {
+  width: 100% !important;
+  height: 100% !important;
 }
